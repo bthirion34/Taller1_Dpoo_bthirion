@@ -1,0 +1,13 @@
+tipo:Diesel:14000:13000.0
+tipo:Sp98:20000:10000.0
+tipo:Bio ethanol:12000:5000.0
+tipo:Sp95:17000:10000.0
+surtidor:Olivia:Diesel:0.0:Sp98:0.0:Bio ethanol:0.0:Sp95:0.0
+surtidor:Matthieu:Diesel:0.0:Sp98:0.0:Bio ethanol:0.0:Sp95:0.0
+surtidor:Angie:Diesel:0.0:Sp98:0.0:Bio ethanol:0.0:Sp95:0.0
+surtidor:Matthieu:Diesel:0.0:Sp98:0.0:Bio ethanol:0.0:Sp95:0.0
+empleado:Olivia:0
+empleado:Angie:0
+empleado:Thais:0
+empleado:Matthieu:0
+empleado:Bastien:0
